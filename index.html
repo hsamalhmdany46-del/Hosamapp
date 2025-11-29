@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>HOSAM</title>
+
+    <style>
+
+        body { 
+
+            background-color: #FFCC99; 
+
+            color: #FFFFF0; 
+
+            text-align: center; 
+
+            font-family: Arial, sans-serif; 
+
+            margin: 0; 
+
+            padding: 0; 
+
+        }
+
+        .btn { 
+
+            background: #222; 
+
+            color: #fff; 
+
+            padding: 12px 25px; 
+
+            border-radius: 10px; 
+
+            text-decoration: none; 
+
+            font-size: 20px; 
+
+            display: inline-block; 
+
+            margin-top: 20px; 
+
+            cursor: pointer; 
+
+            transition: background 0.1s; 
+
+        }
+
+        .btn:hover { background: #555; }
+
+        .video-container { 
+
+            position: relative; 
+
+            width: 100%; 
+
+            max-width: 400px; 
+
+            height: 0; 
+
+            padding-bottom: 177.78%; 
+
+            overflow: hidden; 
+
+            margin: 20px auto; 
+
+        }
+
+        .video-container iframe { 
+
+            position: absolute; 
+
+            top: 0; 
+
+            left: 0; 
+
+            width: 100%; 
+
+            height: 100%; 
+
+            border: 0; 
+
+        }
+
+        #homeSection, #videoSection1, #videoSection2, #videoSection3 { 
+
+            transition: opacity 0.1s ease-in-out; 
+
+        }
+
+        #videoSection1, #videoSection2, #videoSection3 { 
+
+            display: none; 
+
+            opacity: 0; 
+
+        }
+
+        #homeSection.hidden, #videoSection1.hidden, #videoSection2.hidden, #videoSection3.hidden { 
+
+            opacity: 0; 
+
+            pointer-events: none; 
+
+        }
+
+    </style>
+
+    <script>
+
+        // الفيديو الأول
+
+        function showVideo1() {
+
+            const home = document.getElementById("homeSection");
+
+            const video = document.getElementById("videoSection1");
+
+            home.classList.add("hidden");
+
+            setTimeout(() => {
+
+                home.style.display = "none";
+
+                video.style.display = "block";
+
+                setTimeout(() => { video.style.opacity = 1; }, 20);
+
+            }, 300);
+
+        }
+
+        function goHome1() {
+
+            const home = document.getElementById("homeSection");
+
+            const video = document.getElementById("videoSection1");
+
+            video.style.opacity = 0;
+
+            setTimeout(() => {
+
+                video.style.display = "none";
+
+                home.style.display = "block";
+
+                setTimeout(() => { home.classList.remove("hidden"); home.style.opacity = 1; }, 20);
+
+            }, 300);
+
+        }
+
+        // الفيديو الثاني
+
+        function showVideo2() {
+
+            const home = document.getElementById("homeSection");
+
+            const video = document.getElementById("videoSection2");
+
+            home.classList.add("hidden");
+
+            setTimeout(() => {
+
+                home.style.display = "none";
+
+                video.style.display = "block";
+
+                setTimeout(() => { video.style.opacity = 1; }, 20);
+
+            }, 300);
+
+        }
+
+        function goHome2() {
+
+            const home = document.getElementById("homeSection");
+
+            const video = document.getElementById("videoSection2");
+
+            video.style.opacity = 0;
+
+            setTimeout(() => {
+
+                video.style.display = "none";
+
+                home.style.display = "block";
+
+                setTimeout(() => { home.classList.remove("hidden"); home.style.opacity = 1; }, 20);
+
+            }, 300);
+
+        }
+
+        // الفيديو الثالث
+
+        function showVideo3() {
+
+            const home = document.getElementById("homeSection");
+
+            const video = document.getElementById("videoSection3");
+
+            home.classList.add("hidden");
+
+            setTimeout(() => {
+
+                home.style.display = "none";
+
+                video.style.display = "block";
+
+                setTimeout(() => { video.style.opacity = 1; }, 20);
+
+            }, 300);
+
+        }
+
+        function goHome3() {
+
+            const home = document.getElementById("homeSection");
+
+            const video = document.getElementById("videoSection3");
+
+            video.style.opacity = 0;
+
+            setTimeout(() => {
+
+                video.style.display = "none";
+
+                home.style.display = "block";
+
+                setTimeout(() => { home.classList.remove("hidden"); home.style.opacity = 1; }, 20);
+
+            }, 300);
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <!-- الواجهة الرئيسية -->
+
+    <div id="homeSection">
+
+        <h1 style="color:brown;">HOSAM ✨</h1>
+
+        <a class="btn" onclick="showVideo1()">اغنية يالليل</a>
+
+        <a class="btn" onclick="showVideo2()">زامل بقى يبقى</a>
+
+        <a class="btn" onclick="showVideo3()">على باب السيما</a>
+
+    </div>
+
+    <!-- الفيديو الأول -->
+
+    <div id="videoSection1">
+
+        <div class="video-container">
+
+            <iframe src="https://www.instagram.com/reel/DKXvqS1Nnnw/embed" 
+
+                    width="400" height="600" frameborder="0" allowfullscreen>
+
+            </iframe>
+
+        </div>
+
+        <a class="btn" onclick="goHome1()">⬅ العودة للواجهة الرئيسية</a>
+
+    </div>
+
+    <!-- الفيديو الثاني -->
+
+    <div id="videoSection2">
+
+        <div class="video-container">
+
+            <iframe src="https://www.youtube.com/embed/LmI-5kPEUUE?controls=1&modestbranding=1&rel=0&autoplay=1" 
+
+                    allow="autoplay; encrypted-media" allowfullscreen>
+
+            </iframe>
+
+        </div>
+
+        <a class="btn" onclick="goHome2()">⬅ العودة للواجهة الرئيسية</a>
+
+    </div>
+
+    <!-- الفيديو الثالث -->
+
+    <div id="videoSection3">
+
+        <div class="video-container">
+
+            <iframe src="https://www.youtube.com/embed/Lm6fSZfGyAI?controls=1&modestbranding=1&rel=0&autoplay=1" 
+
+                    width="400" height="600" frameborder="0" allowfullscreen>
+
+            </iframe>
+
+        </div>
+
+        <a class="btn" onclick="goHome3()">⬅ العودة للواجهة الرئيسية</a>
+
+    </div>
+
+</body>
+
+</html>
